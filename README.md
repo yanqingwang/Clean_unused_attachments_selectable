@@ -146,6 +146,11 @@ MIT
 - Original plugin: [oz-clear-unused-images](https://github.com/ozntel/oz-clear-unused-images-obsidian) by ozntel
 - Enhanced and maintained by [Yanqing Wang](https://github.com/yanqingwang)
 
+### Issues & Feedback
+
+- GitHub Issues: https://github.com/yanqingwang/Clean_unused_attachments_selectable/issues
+- Email: wangyantsing@qq.com
+
 ---
 
 ## 中文
@@ -289,3 +294,8 @@ MIT
 
 - 原始插件：[oz-clear-unused-images](https://github.com/ozntel/oz-clear-unused-images-obsidian) by ozntel
 - 增强与维护：[Yanqing Wang](https://github.com/yanqingwang)
+
+### 问题与反馈
+
+- GitHub Issues: https://github.com/yanqingwang/Clean_unused_attachments_selectable/issues
+- 邮箱：wangyantsing@qq.com
